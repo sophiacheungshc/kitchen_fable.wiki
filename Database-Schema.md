@@ -53,6 +53,9 @@
 | updated_at   |  datetime | not null                       |
 * index on `rest_id`
 * index on `user_id`
+* index on `date`
+* index on `time`
+* index on `party_size`
 * belongs_to `restaurants`
 * belongs_to `users`
 
