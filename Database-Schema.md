@@ -1,4 +1,4 @@
-## users
+## `users`
 ***
 
 | column name     | data type | details                   |
@@ -12,10 +12,13 @@
 | phone_number    | string    | unique                    |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+* has_many `reservations`
+* has_many `reviews`
 
-## restaurants
+## `restaurants`
 ***
-
 
 | column name  | data type | details               |
 |--------------|:---------:|-----------------------|
@@ -29,10 +32,12 @@
 | phone_number |   string  | not null, unique      |
 | created_at   |  datetime | not null              |
 | updated_at   |  datetime | not null              |
+* has_many `reservations`
+* has_many `reviews`
+* has_many `tags` through `reviews`
 
-## reservations
+## `reservations`
 ***
-
 
 | column name  | data type | details                        |
 |--------------|:---------:|--------------------------------|
@@ -46,8 +51,12 @@
 | phone_number |   string  | not null                       |
 | created_at   |  datetime | not null                       |
 | updated_at   |  datetime | not null                       |
+* index on `rest_id`
+* index on `user_id`
+* belongs_to `restaurants`
+* belongs_to `users`
 
-## reviews
+## `reviews`
 ***
 
 | column name | data type | details                        |
@@ -58,8 +67,15 @@
 | rating_id   |  integer  | not null, indexed, foreign key |
 | body        |   string  | not null                       |
 | recommend   |  boolean  | not null                       |
+* index on `rest_id`
+* index on `author_id`
+* index on `rating_id`
+* belongs_to `restaurants`
+* belongs_to `users`
+* has_one `rating`
+* has_many `tags`
 
-## ratings
+## `ratings`
 ***
 
 | column name | data type | details                                          |
@@ -70,3 +86,13 @@
 | service     |  integer  | not null, include: [1, 2, 3, 4, 5]               |
 | ambience    |  integer  | not null, include: [1, 2, 3, 4, 5]               |
 | noise_level |   string  | not null, include: ["quiet", "moderate", "loud"] |
+* belongs_to `review`
+
+## `tags`
+***
+
+| column name | data type | details                                          |
+|-------------|:---------:|--------------------------------------------------|
+| id          |  integer  | not null, primary key                            |
+| body        |  string   | not null                                         |
+* belongs_to `review`
