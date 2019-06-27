@@ -52,7 +52,7 @@
         author_id: 3,
         rest_id: 1,
         rating_id: 1,
-        body: 'Hands down the best place I've ever been to! Must try while you're in the city.'
+        body: 'Hands down the best place I've ever been to! Must check out when you're in the city.'
       }
     }
   },
