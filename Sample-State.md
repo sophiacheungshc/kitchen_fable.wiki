@@ -66,7 +66,7 @@
   },
   
   session: {
-    session_token: 1a2b3c4d!@#$%
+    session_token: '1a2b3c4d!@#$%'
 }
 
 ```
