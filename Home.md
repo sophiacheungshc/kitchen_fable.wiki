@@ -1,4 +1,4 @@
-Welcome to the kitchen_fable wiki!
+Welcome to the KitchenFable wiki!
 
 # **Project Proposal & Outline**
 
