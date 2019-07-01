@@ -16,6 +16,7 @@
 * index on `session_token, unique: true`
 * has_many `reservations`
 * has_many `reviews`
+* has_many `favorites`
 
 ## `restaurants`
 ***
@@ -26,9 +27,9 @@
 | name         |   string  | not null              |
 | address      |   string  | not null              |
 | rating       |  integer  | not null              |
-| menu         |    text   | not null              |
+| menu_link    |   string  | not null              |
 | cuisine      |   string  | not null              |
-| info         |    text   | not null              |
+| details      |    text   | not null              |
 | phone_number |   string  | not null, unique      |
 | created_at   |  datetime | not null              |
 | updated_at   |  datetime | not null              |
@@ -99,3 +100,15 @@
 | id          |  integer  | not null, primary key                            |
 | body        |  string   | not null                                         |
 * belongs_to `review`
+
+## `favorites`
+***
+
+| column name | data type | details                                          |
+|-------------|:---------:|--------------------------------------------------|
+| id          |  integer  | not null, primary key                            |
+| user_id     |  integer  | not null, indexed                                |
+| rest_id     |  integer  | not null, indexed                                |
+* index on `user_id`
+* index on `rest_id`
+* belongs_to `user`
