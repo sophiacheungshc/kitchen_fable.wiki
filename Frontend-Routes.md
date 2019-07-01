@@ -1,29 +1,21 @@
-Our components are organized as follows:
+### Component Organization
+***
+* Root
+   * App
+   * NavBar
+   * Main Component
+   * Footer
 
-Root
-App
-NavBar
-(main component goes here)
-Footer
-The following routes, defined in App, will render components between NavBar and Footer.
-
-/
-splash
-/signup
-sessionform
-/login
-sessionform
-/search
-restaurantIndex
-restaurantIndexItem
-/restaurant
-restaurantShow
-reservationCreate
-reviewsCreate
-saveCreate
-/restaurant/reviews
-reviewsShow
-/my/profile
-saveShow
-reviewsShow
-saveShow
+### Routes
+***
+* /
+   * splash
+* /signup
+   * SessionForm
+* /login
+   * SessionForm
+* /restaurants
+   * RestIndex
+     * RestIndexItem
+* /restaurants/:restId
+   * RestShow
