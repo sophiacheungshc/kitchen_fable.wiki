@@ -1,4 +1,4 @@
-### Component Organization
+### `Component Organization`
 ***
 * Root
    * App
@@ -6,7 +6,7 @@
    * Main Component
    * Footer
 
-### Routes
+### `Routes`
 ***
 * /
    * splash
@@ -19,3 +19,8 @@
      * RestIndexItem
 * /restaurants/:restId
    * RestShow
+     * ReviewShow
+     * ReservationForm
+* /reservations
+   * ReservationIndex
+
