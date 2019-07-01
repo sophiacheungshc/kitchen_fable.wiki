@@ -1,4 +1,4 @@
-## HTML
+## `HTML`
 ***
 * GET / StaticPagesController#root
 ## API Endpoints
@@ -11,4 +11,9 @@
 * `GET /api/restaurants/:id` - returns restaurant
 ### `reservations`
 * `GET /api/reservations` - returns user's reservation history
+* `DELETE /api/restaurants/:id` - cancel a reservation
+### `reviews`
+* `GET /api/restaurants/:id/reviews` - returns the restaurant's reviews
+### `favorites`
+* `GET /api/favorites` - returns user's favorite restaurants
 
