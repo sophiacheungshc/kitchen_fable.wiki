@@ -20,10 +20,11 @@
 * /restaurants/:restId
    * RestShow
      * ReviewShow
-     * TagShow
      * ReservationForm
 * /reservations
    * ReservationIndex
+     * ReservationIndexItem
 * /favorites
    * FavoriteIndex
+     * FavoriteIndexItem
 
