@@ -23,7 +23,7 @@
         lname: 'Fieri',
         phone_number: '111-222-3333',
       }
-    }
+    },
     restaurants: {
       1: {
         id: 1,
@@ -68,8 +68,8 @@
                       same team behind Marlowe and Park Tavern. Award winning San Francisco designer, Ken Fulk, revamped the 
                       interior with deep leather banquettes, polished brass, zinc and white marble, lending a posh and 
                       sultry feel.'
-      },
-    }
+      }
+    },
     reservations: {
       1: {
         id: 1,
@@ -101,8 +101,7 @@
         occasion: null,
         phone_number: '111-222-3333'
       }
-       
-    }
+    },
     reviews: {
       1: {
         id: 1,
@@ -137,7 +136,7 @@
         recommend: true,
         body: 'Hands down the best place I've ever been to! Must check out when you're in the city.'
       }
-    }
+    },
     tags: {
       1: {
         id: 1,
@@ -159,7 +158,7 @@
         body: 'Tasting Menu',
         review_id: 3
       }
-    }
+    },
     favorites: {
       1: {
         id: 1,
@@ -176,8 +175,10 @@
         user_id: 3,
         rest_id: 3,
       }
+    }
+
   },
-  
+ 
   ui: {
     loading: true/false
   },
@@ -188,6 +189,7 @@
   
   session: {
     session_token: '1a2b3c4d!@#$%'
+  }
 }
 
 ```
