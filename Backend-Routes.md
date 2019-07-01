@@ -7,7 +7,7 @@
 * `POST /api/session` - log in 
 * `DELETE /api/session` - log out 
 ### `restaurants`
-* `GET /api/restaurants` - returns restaurant search results (by name or location)
+* `GET /api/restaurants` - returns restaurant search results (by name, location, or cuisine)
 * `GET /api/restaurants/:id` - returns a restaurant
 ### `reservations`
 * `GET /api/reservations` - returns user's reservation history
@@ -18,6 +18,9 @@
 * `POST /api/reviews` - write a review
 * `DELETE /api/restaurants/:id/review` - delete a review (made by the user)
 * `PATCH /api/reviews/:id` - edit a review (made by the user)
+### `tags`
+* `GET /api/restaurants/:id/tags` - returns the restaurant's tags
+* `POST /api/tags` - create a tag
 ### `favorites`
 * `GET /api/favorites` - returns user's favorite restaurants
 * `POST /api/restaurants/:id/favorites` - favorite a restaurant
