@@ -19,7 +19,7 @@
      * RestIndexItem
 * /restaurants/:restId
    * RestShow
-     * ReviewShow
+     * ReviewIndex
      * ReservationForm
 * /reservations
    * ReservationIndex
