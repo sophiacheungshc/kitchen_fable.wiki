@@ -38,7 +38,8 @@
         description: 'Kusakabe is a gourmet sushi experience in San Francisco that offers diners a delicious way to taste a 
                       style of sushi they may not be familiar with. The chef at Kusakabe serves a prix fixe meal every night 
                       that features the Kaiseki style of sushi. After the meal has been served, diners may order additional 
-                      fare from the a la carte menu.'
+                      fare from the a la carte menu.',
+        favorited: false
       },
       2: {
         id: 2,
@@ -159,23 +160,6 @@
         reviewId: 3
       }
     },
-    favorites: {
-      1: {
-        id: 1,
-        userId: 1,
-        restId: 1,
-      },
-      2: {
-        id: 2,
-        userId: 2,
-        restId: 2,
-      },
-      3: {
-        id: 3,
-        userId: 3,
-        restId: 3,
-      }
-    }
 
   },
  
