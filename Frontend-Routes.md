@@ -8,26 +8,26 @@
 
 ### `Routes`
 ***
-* /
+* `/`
    * splash
-* /signup
+* `/signup`
    * SessionForm
-* /login
+* `/login`
    * SessionForm
-* /restaurants
+* `/restaurants`
    * RestIndex
      * RestIndexItem
-* /restaurants/:restId
+* `/restaurants/:restId`
    * RestShow
      * ReviewsIndex
        * ReviewsIndexItem
      * TagsIndex
        * TagsIndexItem
      * ReservationForm
-* /reservations
+* `/reservations`
    * ReservationIndex
      * ReservationIndexItem
-* /favorites
+* `/favorites`
    * FavoriteIndex
      * FavoriteIndexItem
 
