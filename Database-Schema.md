@@ -9,7 +9,7 @@
 | session_token   | string    | not null, indexed, unique |
 | fname           | string    | not null                  |
 | lname           | string    | not null                  |
-| phone_number    | string    | unique                    |
+| location        | string    | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 * index on `email, unique: true`
@@ -26,6 +26,7 @@
 | id           |  integer  | not null, primary key |
 | name         |   string  | not null              |
 | address      |   string  | not null              |
+| location     |   string  | not null              |
 | phone_number |   string  | not null, unique      |
 | cuisine      |   string  | not null              |
 | menu         |   string  | not null              |
