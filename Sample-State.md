@@ -184,7 +184,7 @@
   },
   
   errors: {
-    login: ["Incorrect username/password, please try again."] 
+    session: ["Incorrect username/password, please try again."] 
   },
   
   session: {
