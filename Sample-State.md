@@ -7,21 +7,21 @@
         email: 'gordon_ramsey@gmail.com',
         fname: 'Gordon',
         lname: 'Ramsey',
-        phoneNumber: '123-456-7890',
+        location: 'New York'
       },
       2: {
         id: 2,
         email: 'anthony_bourdain@gmail.com',
         fname: 'Anthony',
         lname: 'Bourdain',
-        phoneNumber: '234-567-8901',
+        location: 'San Diego'
       },
       3: {
         id: 3,
         email: 'guy@gmail.com',
         fname: 'Guy',
         lname: 'Fieri',
-        phoneNumber: '111-222-3333',
+        location: 'San Francisco'
       }
     },
     restaurants: {
