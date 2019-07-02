@@ -1,3 +1,5 @@
+Kitchen Fable is an Open Table clone, and is a web application that allows users to make reservations at specific restaurants located throughout the country, and to leave reviews for that restaurant after completing the reservation.
+***
 1. ### Hosting on Heroku (7/03, 1 day)
 2. ### User Auth (7/04, 2 days)
 * Users may sign up, sign in, sign out, or try a demo log in
